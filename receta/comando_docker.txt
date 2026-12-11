@@ -1,0 +1,11 @@
+# Encender MongoDB (un solo servidor) para la Parte II
+docker run -d --name farmabajio-mongo -p 27017:27017 mongo:7.0
+
+# Ver que esta encendido
+docker ps
+
+# Entrar a la consola de MongoDB
+docker exec -it farmabajio-mongo mongosh
+
+# Dentro de mongosh, usar la base de datos
+use farmabajio

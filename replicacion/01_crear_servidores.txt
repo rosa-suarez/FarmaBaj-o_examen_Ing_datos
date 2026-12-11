@@ -1,0 +1,7 @@
+# Crear la red y los 3 servidores en powershell
+
+docker network create farma-red
+docker run -d --name mongo1 --network farma-red mongo:7.0 --replSet rs0 --bind_ip_all
+docker run -d --name mongo2 --network farma-red mongo:7.0 --replSet rs0 --bind_ip_all
+docker run -d --name mongo3 --network farma-red mongo:7.0 --replSet rs0 --bind_ip_all
+docker ps

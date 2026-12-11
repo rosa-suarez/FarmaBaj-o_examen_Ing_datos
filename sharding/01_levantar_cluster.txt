@@ -1,0 +1,5 @@
+# Encender los 4 servidores del clúster -> powershell
+
+cd sharding
+docker compose -f compose.sharding.yml up -d
+docker ps

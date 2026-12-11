@@ -1,0 +1,25 @@
+services:
+  configsvr:
+    image: mongo:7.0
+    container_name: configsvr
+    command: mongod --configsvr --replSet rsConfig --port 27017 --bind_ip_all
+
+  shard1:
+    image: mongo:7.0
+    container_name: shard1
+    command: mongod --shardsvr --replSet rsShard1 --port 27017 --bind_ip_all
+
+  shard2:
+    image: mongo:7.0
+    container_name: shard2
+    command: mongod --shardsvr --replSet rsShard2 --port 27017 --bind_ip_all
+
+  mongos:
+    image: mongo:7.0
+    container_name: mongos
+    command: mongos --configdb rsConfig/configsvr:27017 --port 27017 --bind_ip_all
+    restart: always
+    depends_on:
+      - configsvr
+      - shard1
+      - shard2

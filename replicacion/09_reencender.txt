@@ -1,0 +1,12 @@
+# Volver a encender mongo1 y ver que regresa como secundario -> powershell
+
+docker start mongo1
+docker exec -it mongo1 mongosh
+
+# Revisar el estado del replica set -> mongosh
+
+rs.status().members.forEach(m => print(m.name + " -> " + m.stateStr))
+
+# Salir de mongosh -> mongosh
+
+exit

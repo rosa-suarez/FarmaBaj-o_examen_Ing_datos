@@ -1,0 +1,4 @@
+# Ver a que hora se apago mongo1 -> powershell
+# El tiempo de cambio = hora de eleccion del nuevo primario - hora de apagado
+
+docker inspect -f "{{.State.FinishedAt}}" mongo1

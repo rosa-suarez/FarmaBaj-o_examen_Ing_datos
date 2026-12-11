@@ -1,0 +1,3 @@
+# Apagar de golpe el primario para simular una falla -> powershell
+
+docker kill mongo1

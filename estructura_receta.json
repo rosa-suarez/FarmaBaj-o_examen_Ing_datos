@@ -1,0 +1,18 @@
+{
+  "folio": "REC-0001",
+  "fecha": "2026-11-20",
+  "sucursal": "Aguascalientes",
+  "paciente": {
+    "paciente_id": "PAC-001",
+    "nombre": "María López"
+  },
+  "medico": {
+    "medico_id": "MED-001",
+    "nombre": "Dra. Laura Méndez",
+    "cedula": "11928374"
+  },
+  "medicamentos": [
+    { "medicamento_id": "MDC-002", "nombre": "Amoxicilina 500 mg", "dosis": "1 cápsula cada 8 horas" },
+    { "medicamento_id": "MDC-001", "nombre": "Paracetamol 500 mg", "dosis": "1 tableta cada 8 horas" }
+  ]
+}
